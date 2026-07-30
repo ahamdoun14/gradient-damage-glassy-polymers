@@ -1,0 +1,4 @@
+*.f text eol=lf
+*.md text eol=lf
+*.bib text eol=lf
+*.cff text eol=lf

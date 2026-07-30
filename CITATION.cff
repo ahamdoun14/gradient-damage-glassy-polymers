@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the associated article."
+title: "Gradient-Damage Model for Amorphous Glassy Polymers"
+type: software
+authors:
+  - family-names: Hamdoun
+    given-names: Ayoub
+  - family-names: Mahnken
+    given-names: Rolf
+  - family-names: Ostwald
+    given-names: Richard
+date-released: 2026-04-16
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Hamdoun
+      given-names: Ayoub
+    - family-names: Mahnken
+      given-names: Rolf
+    - family-names: Ostwald
+      given-names: Richard
+  title: "A gradient-damage model for amorphous glassy polymers: Consistent formulation of viscoplasticity and damage evolution in a micromorphic framework"
+  journal: "European Journal of Mechanics / A Solids"
+  volume: 119
+  year: 2026
+  doi: 10.1016/j.euromechsol.2026.106137

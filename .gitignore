@@ -1,0 +1,28 @@
+# FEAP outputs and local runs
+*.out
+*.log
+*.res
+*.plt
+*.vtk
+*.vtu
+*.pvd
+
+# Fortran build products
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.so
+*.dll
+*.exe
+
+# Local build directories
+build/
+bin/
+
+# Editor and OS files
+.DS_Store
+*.swp
+*.swo
+*~
